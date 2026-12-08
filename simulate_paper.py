@@ -1,9 +1,6 @@
 """
 Reproduce the model simulations reported in the paper.
 
-Runs Model 1 (independent RW) and Model 2 (shared environment) on the task design,
-with identical random draws for every setting, and writes to results/:
-
     fig2_forecasts.png        Figure 2: mean forecasts, Model 1 vs Model 2 (w = 0.5)
     fig3_coupling.png         Figure 3: change in the other option's forecast after one forced outcome
     fig4_aligned_choice.png   Figure 4: free partner choice aligned to the change trial
